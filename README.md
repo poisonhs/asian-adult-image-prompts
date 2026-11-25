@@ -1,6 +1,6 @@
 # Asian Adult Image Prompts
 
-为支持 Agent Skills 的 AI 客户端提供成年、虚构、亚洲风格 editorial 或 boudoir 图像提示词。它会组合场景、构图、服装、光线、姿势与表情，生成连贯的英文图像提示词，并内置上游模板快照。
+为支持 Agent Skills 的 AI 客户端提供成年、虚构、亚洲风格 editorial 或 boudoir 图像提示词。它会组合场景、构图、服装、光线、姿势与表情，生成连贯的英文图像提示词。
 
 ## 安装
 
