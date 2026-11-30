@@ -76,6 +76,7 @@ Mention any material assumption in `Brief`. Do not expose a long chain of reason
 - Named-character series: for 「阿离」 use the anchor `Ali (阿离), an adult Chinese woman with almond eyes, long straight black hair, a small beauty mark under her left eye`; keep it verbatim across sets for face consistency.
 - These prompts target local NSFW-capable models; mainstream online platforms refuse them — say so in 使用提示.
 - No black-and-white or monochrome output: never use B&W film stocks or styling (Ilford HP5, Tri-X, Delta, `black and white`, `monochrome`, `grayscale`, 黑白) — every prompt stays in color.
+- 不写分辨率堆词：`8k`、`4K`、`ultra HD`、`high resolution`、`megapixel`、`HDR`、`8K resolution` 一律不用，对扩散模型无约束、只稀释提示词。质感改用具体描述：胶片型号、`fine grain`、`sharp focus on skin pores`、`detailed skin texture`、镜头与光圈数值。
 - Pose/outfit sourcing: when the user names a pose family (M字开腿, 回眸, 跪立…) or asks to vary poses, pull exact entries from `references/pose-atlas-anhao.md` and cite the pose ID in the Brief (e.g. `参考 P018 M字开腿（坐位・双手后撑）`); each pose has five angle variants (正面/俯视/仰视/侧面/斜侧), so swap angles across sets instead of inventing new poses.
 
 ## Maintenance
